@@ -1,0 +1,25 @@
+User Prompt
+     │
+     ▼
+LLM (GPT-5)
+     │
+     ▼
+Decides Tool Call
+     │
+     ▼
+MCP Client
+     │
+     ▼
+MCP Servers
+ ├── Math Server
+ ├── Expense Tracker
+ └── Manim Animation
+     │
+     ▼
+Tool Result
+     │
+     ▼
+LLM Final Response
+
+
+This code creates an AI agent that connects to multiple MCP servers and allows GPT to automatically call tools like math operations, expense tracking, and animation generation.

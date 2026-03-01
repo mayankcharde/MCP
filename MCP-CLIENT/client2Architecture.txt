@@ -1,0 +1,30 @@
+User
+ │
+ ▼
+Streamlit Chat UI
+ │
+ ▼
+GPT Model
+ │
+ ▼
+LangChain Tool Binding
+ │
+ ▼
+MCP Client
+ │
+ ▼
+MCP Servers
+ ├── Math Server
+ ├── Expense Tracker
+ └── Manim Animation
+ │
+ ▼
+Tool Result
+ │
+ ▼
+Final AI Response
+ │
+ ▼
+Displayed in Chat UI 
+
+This program creates a Streamlit-based AI chat application where GPT can automatically call MCP tools (math, expense tracking, and animation) and return clean final responses to the user.
