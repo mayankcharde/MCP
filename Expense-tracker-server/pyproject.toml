@@ -1,0 +1,13 @@
+[project]
+name = "expense-tracker-mcp"
+version = "0.1.0"
+description = "Expense tracker MCP server"
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp"
+]
+
+[dependency-groups]
+dev = [
+    "fastmcp>=3.0.2",
+]

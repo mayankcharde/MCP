@@ -1,0 +1,4 @@
+SETTING MCP IN REMOTE SERVER 
+
+uv add fastmcp
+
